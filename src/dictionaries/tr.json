@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Next.js Test Projesi",
+    "description": "Test amaçlı basit bir Next.js uygulaması"
+  },
+  "nav": {
+    "features": "Özellikler",
+    "demo": "Demo",
+    "language": "Dil"
+  },
+  "hero": {
+    "badge": "🚀 Next.js 16 · React 19 · Tailwind 4",
+    "titleStart": "Basit ama",
+    "titleHighlight": "şık",
+    "titleEnd": "bir test projesi",
+    "subtitle": "Deploy, CI ve Docker akışlarını denemek için hazırlanmış minimal bir Next.js uygulaması.",
+    "ctaDemo": "Demoyu dene",
+    "ctaDocs": "Dokümantasyon →"
+  },
+  "features": [
+    {
+      "icon": "⚡",
+      "title": "Hızlı",
+      "text": "Turbopack ile anında geliştirme, standalone çıktı ile hafif production imajı."
+    },
+    {
+      "icon": "🎨",
+      "title": "Tailwind CSS",
+      "text": "Utility-first stil yaklaşımı ile hızlıca güzel arayüzler."
+    },
+    {
+      "icon": "🐳",
+      "title": "Docker Hazır",
+      "text": "Çok aşamalı Dockerfile ile tek komutla container olarak çalıştır."
+    },
+    {
+      "icon": "📦",
+      "title": "pnpm",
+      "text": "Hızlı ve disk dostu paket yönetimi."
+    }
+  ],
+  "counter": {
+    "label": "Etkileşimli Demo",
+    "decrement": "Azalt",
+    "reset": "Sıfırla",
+    "increment": "Artır"
+  },
+  "footer": "Test amaçlı oluşturuldu · Next.js"
+}

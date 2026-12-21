@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Next.js Test Project",
+    "description": "A simple Next.js app for testing purposes"
+  },
+  "nav": {
+    "features": "Features",
+    "demo": "Demo",
+    "language": "Language"
+  },
+  "hero": {
+    "badge": "🚀 Next.js 16 · React 19 · Tailwind 4",
+    "titleStart": "A simple but",
+    "titleHighlight": "elegant",
+    "titleEnd": "test project",
+    "subtitle": "A minimal Next.js app built to try out deploy, CI and Docker workflows.",
+    "ctaDemo": "Try the demo",
+    "ctaDocs": "Documentation →"
+  },
+  "features": [
+    {
+      "icon": "⚡",
+      "title": "Fast",
+      "text": "Instant development with Turbopack, lightweight production image with standalone output."
+    },
+    {
+      "icon": "🎨",
+      "title": "Tailwind CSS",
+      "text": "Build beautiful interfaces quickly with a utility-first approach."
+    },
+    {
+      "icon": "🐳",
+      "title": "Docker Ready",
+      "text": "Run it as a container with a single command using the multi-stage Dockerfile."
+    },
+    {
+      "icon": "📦",
+      "title": "pnpm",
+      "text": "Fast, disk-efficient package management."
+    }
+  ],
+  "counter": {
+    "label": "Interactive Demo",
+    "decrement": "Decrement",
+    "reset": "Reset",
+    "increment": "Increment"
+  },
+  "footer": "Built for testing · Next.js"
+}
